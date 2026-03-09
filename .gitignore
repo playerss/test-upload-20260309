@@ -1,0 +1,10 @@
+# 测试目录
+test-github-upload/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

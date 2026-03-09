@@ -1,0 +1,12 @@
+# Test Files for GitHub Upload/Download
+
+This directory contains test files to verify GitHub upload and download functionality.
+
+## Files
+- test1.txt - Simple text file
+- config.json - JSON configuration
+- readme.md - This readme
+
+## Purpose
+Testing OpenClaw GitHub integration
+Created: 2026-03-09
